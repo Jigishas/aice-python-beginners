@@ -1,1 +1,3 @@
 this is a car.txt file on ev-inovation branch
+Resolved line mentions electric.
+Resolved line mentions solar.
