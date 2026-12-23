@@ -2,3 +2,9 @@
 #Uses string repetition with *
 
 #Uses double-quoted f-string syntax.
+
+name = "Alice"
+border = "*" * 30
+
+print(border)
+print(f"Welcome, {name}!")
