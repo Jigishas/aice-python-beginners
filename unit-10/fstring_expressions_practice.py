@@ -1,0 +1,1 @@
+# Create price and quantity variables. Use an f-string containing an embedded calculation such as price * quantity, with a format specifier that displays the result to two decimal places.
