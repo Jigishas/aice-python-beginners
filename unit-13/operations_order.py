@@ -13,3 +13,6 @@ c +=a
 d -=x
 e *=y
 
+print(c)
+print(d)
+print(e)
